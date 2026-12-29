@@ -1,0 +1,8 @@
+{
+  "model": "qwen2vl",
+  "precision": "fp16",
+  "n_images": 200,
+  "peak_vram_gb": 5.260342121124268,
+  "model_size_gb": 4.114556938409805,
+  "latency_mean_s": 0.9324264788627624
+}

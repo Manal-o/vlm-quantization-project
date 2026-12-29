@@ -1,0 +1,8 @@
+{
+  "model": "smolvlm",
+  "precision": "int8",
+  "n_images": 200,
+  "peak_vram_gb": 3.9789185523986816,
+  "model_size_gb": 2.2813949286937714,
+  "latency_mean_s": 4.682954741716385
+}

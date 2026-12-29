@@ -1,0 +1,8 @@
+{
+  "model": "smolvlm",
+  "precision": "fp16",
+  "n_images": 200,
+  "peak_vram_gb": 4.661317348480225,
+  "model_size_gb": 4.184009522199631,
+  "latency_mean_s": 1.228149653673172
+}

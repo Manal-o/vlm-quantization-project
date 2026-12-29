@@ -4,7 +4,7 @@ option: "A"            # "A" = légendes pour LoRA, "B" = VLM comme juge
 
 data:
   dataset: "flickr8k"
-  n_images: 500        # sous-ensemble d'évaluation (500 à 2000)
+  n_images: 200        # sous-ensemble d'évaluation (500 à 2000)
   image_size: null     # laissé au processor du modèle
 
 models:
