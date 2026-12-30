@@ -9,7 +9,7 @@ Projet 7. Comparaison de deux petits modèles vision-langage, SmolVLM-Instruct e
 | Membre | GitHub | Responsabilités |
 |---|---|---|
 | Manal Ourziq | [@Manal-o](https://github.com/Manal-o) | Mise en place du dépôt et de la structure, téléchargement et préparation des données (Flickr8k), chargement des modèles en fp16 / 8 bits / 4 bits, exécution des 6 configurations sur Colab et Kaggle, évaluation (BLEU-4, CIDEr, ROUGE-L, METEOR, VRAM, latence), figures et exemples, démonstration Gradio et vidéo, rédaction du rapport |
-| Aya Matou | [@Aya-5-prog](https://github.com/Aya-5-prog) | _à compléter avec ce qu'Aya a réellement fait_ |
+| Aya Matou | [@Aya-5-prog](https://github.com/Aya-5-prog) | Vérification des licences du jeu de données et des modèles (`docs/LICENCES.md`), réflexion éthique (`docs/ETHICS.md`), relecture du rapport, tests de la démonstration sur ses propres images, préparation et présentation d'une partie de la soutenance (éthique, limites) |
 
 ## Option choisie
 
